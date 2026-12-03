@@ -1,5 +1,5 @@
 /* STUDENT EDIT: THEME. Change one color, save, refresh and check readability. */
-:root { --ink: #203149; --paper: #f7f9fc; --accent: #164c73; --card: #ffffff; }
+:root { --ink: #203149; --paper: #f7f9fc; --accent: #025277; --card: #ffffff; }
 /* BASE: border-box includes padding/border in widths; line-height helps reading. */
 * { box-sizing: border-box; }
 body { margin: 0; font-family: system-ui, sans-serif; line-height: 1.6; color: var(--ink); background: var(--paper); }
